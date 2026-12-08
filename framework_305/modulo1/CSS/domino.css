@@ -1,0 +1,21 @@
+body {
+    background: #eee;
+}
+
+.ficha {
+    display: flex;
+    width: 180px;
+    height: 80px;
+    border: 3px solid black;
+    border-radius: 10px;
+    margin: 20px;
+    background: beige;
+}
+
+.lado {
+    width: 50%;
+    text-align: center;
+    padding: 15px;
+    font-size: 22px;
+    border-right: 2px solid black;
+}
