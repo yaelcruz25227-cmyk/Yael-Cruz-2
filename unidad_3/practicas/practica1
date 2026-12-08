@@ -1,0 +1,6 @@
+plantilla="|nombre|{}|edad|{}|peso|{:.2f}"
+nombre="yael"
+edad=16
+peso=75
+expresion=plantilla.format(nombre,edad,peso)
+print(expresion)
